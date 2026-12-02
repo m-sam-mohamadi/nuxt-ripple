@@ -1,6 +1,6 @@
 {
   "name": "@msammohamadi/nuxt-ripple",
-  "version": "0.2.1",
+  "version": "0.2.3",
   "description": "A lightweight, framework-agnostic ripple effect for Nuxt and Vue applications.",
   "type": "module",
   "license": "MIT",

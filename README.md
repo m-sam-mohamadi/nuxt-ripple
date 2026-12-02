@@ -2,7 +2,7 @@
 
 A small, framework-agnostic ripple engine distributed as a Nuxt module. It uses delegated DOM events, computed element geometry, and the Web Animations API with a CSS fallback. It has no runtime dependencies.
 
-> **Release status:** 0.2.0 is a development release. The core TypeScript checks are run independently; the full Nuxt build, Vitest suite, and real-browser matrix must pass before publishing a stable release.
+> **Release status:** Version 0.2.3 is published on npm.
 
 ## Requirements
 
@@ -14,20 +14,20 @@ A small, framework-agnostic ripple engine distributed as a Nuxt module. It uses 
 
 ```bash
 # npm
-npm install nuxt-ripple
+npm install @msammohamadi/nuxt-ripple
 
 # pnpm
-pnpm add nuxt-ripple
+pnpm add @msammohamadi/nuxt-ripple
 
 # bun
-bun add nuxt-ripple
+bun add @msammohamadi/nuxt-ripple
 ```
 
 Register the module in `nuxt.config.ts`:
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['nuxt-ripple'],
+  modules: ['@msammohamadi/nuxt-ripple/module'],
   ripple: {
     enabled: true,
     color: 'currentColor',
@@ -112,7 +112,7 @@ The ripple host uses viewport coordinates. While an animation is active, one sha
 ## Using the Core Engine outside Nuxt
 
 ```ts
-import { createRippleEngine } from 'nuxt-ripple/core'
+import { createRippleEngine } from '@msammohamadi/nuxt-ripple/core'
 
 const ripple = createRippleEngine({
   color: '#d5b984',
